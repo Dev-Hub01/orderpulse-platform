@@ -1,0 +1,11 @@
+# Compiled artifacts & IDE files
+target/
+build/
+.idea/
+*.iml
+.vscode/
+*.log
+
+# Local secrets / environment files (never commit real passwords or API keys)
+.env
+backend/src/main/resources/application-local.yml
